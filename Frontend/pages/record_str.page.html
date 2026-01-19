@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Record</title>
+    <link rel="stylesheet" href="../styles/common.style.css">
+    <link rel="stylesheet" href="../styles/record.style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="title t-change">
+            <p>RECORD</p>
+        </div>
+
+        <div class="record-name">MAX REPS</div>
+
+        <div class="workout-section">
+            <div class="w-item">
+                <div class="w-name">Push-ups</div>
+                <div class="w-value"><input type="text" class="w-input" id="push-value"></div>
+            </div>
+            <div class="w-item">
+                <div class="w-name">Pull-ups</div>
+                <div class="w-value"><input type="text" class="w-input" id="pull-value"></div>
+            </div>
+            <div class="w-item">
+                <div class="w-name">Abs</div>
+                <div class="w-value"><input type="text" class="w-input" id="abs-value"></div>
+            </div>
+            <div class="w-item">
+                <div class="w-name">Squats</div>
+                <div class="w-value"><input type="text" class="w-input" id="squats-value"></div>
+            </div>
+        </div>
+
+        <div class="record-btn-section">
+            <button class="record-btn btn-border-green btn-color-green" id="str-submit-btn">CONFIRM</button>
+            <button class="record-btn btn-border-red btn-color-red" id="str-back-btn">CANCEL</button>
+        </div>
+    </div>
+    <!-- Js  -->
+    <script src="../../Backend/routes/record_str.route.js"></script>
+    <script src="../../Backend/configs/record_str.config.js"></script>
+</body>
+</html>

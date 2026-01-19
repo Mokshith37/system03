@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quest</title>
+    <link rel="stylesheet" href="../styles/common.style.css">
+    <link rel="stylesheet" href="../styles/quest.style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="btn-section">
+            <button class="btn-border btn-red" id="btn-to-profile_str">
+                <div class="btn-design"></div>
+            </button>
+            <button class="btn-border btn-blue btn-change" id="btn-to-record_str">
+                <div class="btn-design"></div>
+            </button>
+        </div>
+        <div class="title">
+            <p>QUEST</p>
+        </div>
+        <div class="note">[ Daily Quest : Monday - Friday ]</div>
+        <div class="workout-section">
+            <div class="w-item">
+                <div class="w-name">Push-ups</div>
+                <div class="w-value" id="push-rep-value">30reps</div>
+            </div>
+            <div class="w-item">
+                <div class="w-name">Pull-ups</div>
+                <div class="w-value" id="pull-rep-value">15reps</div>
+            </div>
+            <div class="w-item">
+                <div class="w-name">Abs</div>
+                <div class="w-value" id="abs-rep-value">30reps</div>
+            </div>
+            <div class="w-item">
+                <div class="w-name">Squats</div>
+                <div class="w-value" id="squats-rep-value">60reps</div>
+            </div>
+        </div>
+        <div class="quote">Be a <span style="color:#00c400e9">BETTER VERSION</span> of yourself</div>
+        <div class="checkbox">
+            <input type="checkbox" id="dailyCheck">
+        </div>
+    </div>
+    <!-- Js  -->
+    <script src="../../Backend/routes/quest_str.route.js"></script>
+    <script src="../../Backend/configs/quest_str.config.js"></script>
+</body>
+</html>

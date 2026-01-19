@@ -1,0 +1,116 @@
+.t-change {
+    margin-top: 5%;
+}
+
+.record-name {
+    width: 60%;
+    height: 7%;
+    margin-top: 5%;
+    display: flex;
+    align-items: center;
+    padding-left: 4%;
+    font-size: 20px;
+}
+
+/* ------------------------------------------------- */
+.workout-section {
+    margin-top: 1rem;
+    height: 50%;
+    width: 60%;
+    border: 3px solid #00b3ffdb;
+    border-radius: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.w-item {
+    font-size: 18px;
+    height: 20%;
+    width: 100%;
+    display: flex;
+}
+.w-name {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.w-value {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.w-input {
+    background: inherit;
+    border: 2px solid #00b3ffdb;
+    border-radius: 1rem;
+    height: 70%;
+    width: 30%;
+    color: #d85d31ed;
+    font-size: 24px;
+    text-align: center;
+}
+.w-input:active {
+    outline: none;
+}
+
+/* ------------------------------------------------ */
+
+
+.record-btn-section {
+    width: 58%;
+    height: 15%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.record-btn {
+    height: 70%;
+    width: 40%;
+    background: inherit;
+    border: 3px solid;
+    font-size: 20px;
+    border-radius: 1rem;
+}
+
+#str-submit-btn:hover {
+    border-color: #c7ff99e9 !important;
+    color: #c7ff99e9 !important;
+}
+#str-back-btn:hover {
+    border-color: #ff9f9fe9 !important;
+    color: #ff9f9fe9 !important;
+}
+
+#str-submit-btn:active {
+    border-color: #255200e9 !important;
+    color: #255200e9 !important;
+}
+#str-back-btn:active {
+    border-color: #650000e9 !important;
+    color: #650000e9 !important;
+}
+#agi-submit-btn:hover {
+    border-color: #c7ff99e9 !important;
+    color: #c7ff99e9 !important;
+}
+#agi-back-btn:hover {
+    border-color: #ff9f9fe9 !important;
+    color: #ff9f9fe9 !important;
+}
+
+#agi-submit-btn:active {
+    border-color: #255200e9 !important;
+    color: #255200e9 !important;
+}
+#agi-back-btn:active {
+    border-color: #650000e9 !important;
+    color: #650000e9 !important;
+}
+

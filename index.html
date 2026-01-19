@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="./Frontend/styles/common.style.css">
+    <link rel="stylesheet" href="./Frontend/styles/profile.style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="btn-section">
+            <button class="btn-border btn-green" id="btn-to-skill">
+                <div class="btn-design"></div>
+            </button>
+            <button class="btn-border btn-blue btn-change" id="btn-to-quest">
+                <div class="btn-design"></div>
+            </button>
+        </div>
+        <div class="title">
+            <p>PROFILE</p>
+        </div>
+        <div class="info-section">
+            <div class="image-section">
+                <img src="./Frontend/Images/player.png" alt="player-image" class="player-img">
+            </div>
+            <div class="info">
+                <div class="info-item">
+                    <div class="info-label">PLAYER</div>
+                    <div class="i-sep">:</div>
+                    <div class="info-value">Mokshith</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">DP</div>
+                    <div class="i-sep">:</div>
+                    <div class="info-value" id="dp-value">0</div>
+                </div>
+            </div>
+        </div>
+        <div class="ability-section">
+            <div class="ability-sub-section">
+                <div class="a-item">
+                    <div class="a-label">STRENGTH</div>
+                    <div class="a-sep">:</div>
+                    <div class="a-value" id="str-value">0</div>
+                </div>
+                <div class="a-item">
+                    <div class="a-label">AGILITY</div>
+                    <div class="a-sep">:</div>
+                    <div class="a-value" id="agi-value">0</div>
+                </div>
+            </div>
+            <div class="ability-sub-section">
+                <div class="a-item">
+                    <div class="a-label">CALISTHENICS LEVEL</div>
+                    <div class="a-sep">:</div>
+                    <div class="a-value" id="cal-level">1</div>
+                </div>
+                <div class="a-item">
+                    <div class="a-label">COMBAT LEVEL</div>
+                    <div class="a-sep">:</div>
+                    <div class="a-value" id="com-level">1</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Js -->
+    <script src="./Backend/routes/profile.route.js"></script>
+    <script src="./Backend/configs/profile.config.js"></script>
+</body>
+</html>

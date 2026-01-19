@@ -1,0 +1,90 @@
+.skill-section {
+    margin-top: 2.5rem;
+    height: 30%;
+    width: 90%;
+    border: 3px solid #00b3ffdb;
+    border-radius: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.skill-label {
+    height: 35%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 7%;
+    font-size: 18px;
+}
+
+.skill-info {
+    height: 40%;
+    width: 90%;
+    border: 3px solid #e16335ec;
+    border-radius: 1rem;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+}
+.s-move {
+    margin-left: 1.5rem;
+    width: 67%;
+    font-size: 20px;
+}
+.s-set-section {
+    margin-left: 1rem;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 70%;
+    width:15%;
+    border:3px solid #992828e8;
+    color: #992828e8;
+    font-size: 20px;
+    border-radius: 1rem;
+}
+
+.s-set-count {
+    width: 2rem;
+    text-align: center;
+}
+.s-sep {
+    margin: 0 0.5rem;
+}
+.s-max-set {
+    width: 2rem;
+    text-align: center;
+    font-size: 1rem;
+}
+.s-btn {
+    margin-left: 1rem;
+    height: 70%;
+    width: 8%;
+    border: 2px solid;
+    border-radius: 1rem;
+    font-size: 24px;
+    font-weight: bolder #00c400e9;
+    color: #00c400e9;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+
+}
+
+#cal-incre-btn:hover {
+    border-color: #c7ff99e9 !important;
+    color: #c7ff99e9 !important;
+}
+#com-incre-btn:hover {
+    border-color: #c7ff99e9 !important;
+    color: #c7ff99e9 !important;
+}
+#cal-incre-btn:active {
+    border-color: #2e6500e9 !important;
+    color: #2e6500e9 !important;
+}
+#com-incre-btn:active {
+    border-color: #2e6500e9 !important;
+    color: #2e6500e9 !important;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill</title>
+    <link rel="stylesheet" href="../styles/common.style.css">
+    <link rel="stylesheet" href="../styles/skill.style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="btn-section">
+            <button class="btn-border btn-red btn-change" id="btn-to-profile">
+                <div class="btn-design"></div>
+            </button>
+        </div>
+        <div class="title">
+            <p>SKILL</p>
+        </div>
+        <div class="skill-section">
+            <div class="skill-label"><p>Calisthenics Skill</p></div>
+            <div class="skill-info">
+                <div class="s-move" id="cal-name">Push-ups 15</div>
+                <div class="s-set-section">
+                    <div class="s-set-count" id="cal-value">0</div>
+                    <div class="s-sep">/</div>
+                    <div class="s-max-set">10</div>
+                </div>
+                <div class="s-btn" id="cal-incre-btn">+</div>
+            </div>
+        </div>
+        <div class="skill-section">
+            <div class="skill-label"><p>Combat Skill</p></div>
+            <div class="skill-info">
+                <div class="s-move" id="com-name">Jab-Cross 50</div>
+                <div class="s-set-section">
+                    <div class="s-set-count" id="com-value">0</div>
+                    <div class="s-sep">/</div>
+                    <div class="s-max-set">100</div>
+                </div>
+                <div class="s-btn" id="com-incre-btn">+</div>
+            </div>
+        </div>
+    </div>
+    <!-- Js  -->
+    <script src="../../Backend/routes/skill.route.js"></script>
+    <script src="../../Backend/dbs/db.js"></script>
+    <script src="../../Backend/configs/skill.config.js"></script>
+</body>
+</html>
